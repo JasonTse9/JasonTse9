@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Data Analysis Bootcamp Portfolio
 --------------------------------
 
-Hello, I'm Jason Tse, wanting to change careers from hospitality into the world of tech and IT. I have always been passionate about game development, software development, IT and cybersecurity. I have experience with Microsoft Excel, Tableau, Power BI, MySQL and Python and I am open to learning more software skills to further myself with more knowledge and be poficient within the industry.
+Hello, I'm Jason Tse, wanting to change careers from hospitality into the world of tech and IT. I have always been passionate about game development, software development, IT and cybersecurity. I have experience with Microsoft Excel, Tableau, Power BI, MySQL and Python and I am open to learning more software skills to further myself with more knowledge and be proficient within the industry.
 
 Working in the restaurant industry for the past several years has taught me the importance of teamwork, good communication, adapting myself in a fast place environment, problem solving and providing excellent customer service.
 
